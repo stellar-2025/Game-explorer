@@ -1,0 +1,20 @@
+
+/* TABLET */
+@media (max-width: 950px) {
+    #results {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 580px) {
+    #results {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .game-card > img {
+        height: 200px;
+    }
+}

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Games | Game Explorer</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>GAME EXPLORER</h1>
+        <div>
+            <a href="../index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Explore <span>Games</span></h1>
+        <p>Discover exciting games and find your next adventure.</p>
+    </header>
+
+    <main>
+        <section class="explore-controls">
+            <input
+                type="search"
+                id="search"
+                placeholder="Search games by name..."
+            >
+
+            <select id="genre-filter">
+                <option value="">All Genres</option>
+            </select>
+        </section>
+
+        <p id="status">Loading games...</p>
+
+        <section id="results"></section>
+    </main>
+
+    <footer>
+        <p>Game Explorer | Discover. Play. Enjoy.</p>
+        <p>Game data provided by
+            <a href="https://www.freetogame.com/" target="_blank">
+                FreeToGame
+            </a>
+        </p>
+    </footer>
+
+    <script type="module" src="../scripts/explore.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Explorer</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <script type="module" src="./scripts/app.js"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🎮 Game Explorer</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pages/explore.html">Explore</a>
+            <a href="pages/favourites.html">Favourites</a>
+            <a href="pages/about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">DISCOVER YOUR NEXT ADVENTURE</p>
+            <h1>Find Games You'll Love</h1>
+            <p>Explore games, discover new genres and save your favourites.</p>
+
+            <div class="search-area">
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Search games by name..."
+                    aria-label="Search games"
+                >
+
+                <select id="genre-filter" aria-label="Filter by genre">
+                    <option value="">All Genres</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="games-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Explore Games</h2>
+                    <p>Find your next favourite game.</p>
+                </div>
+            </div>
+
+            <p id="status" class="status" role="status">Loading games...</p>
+
+            <div id="results" class="card-grid"></div>
+        </section>
+
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Have a suggestion? Send us a message.</p>
+
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your name">
+                <input type="email" name="email" placeholder="Your email">
+                <textarea name="message" placeholder="Your message"></textarea>
+
+                <p id="form-error" class="error-message" role="alert"></p>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Game Explorer</p>
+    </footer>
+
+</body>
+</html>
