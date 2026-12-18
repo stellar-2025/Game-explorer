@@ -313,3 +313,19 @@ a {
     background: var(--primary);
     color: var(--bg);
 }
+.game-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 217, 255, 0.15);
+}
+
+.game-card img {
+    transition: transform 0.3s ease;
+}
+
+.game-card:hover img {
+    transform: scale(1.03);
+}
