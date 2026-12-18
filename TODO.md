@@ -1,35 +1,21 @@
-# Game Explorer – TODO List
 
-## M1: Project Setup
+# Game Explorer - Project TODO
 
-- [ ] Create GitHub repository.
-- [ ] Create project folder strudcture.
-- [ ] Create HTML, CSS and JavaScript files.
+## Completed Features
+- [x] Create homepage
+- [x] Integrate FreeToGame API
+- [x] Display game cards
+- [x] Search games by title
+- [x] Filter games by genre
+- [x] Add games to favourites
+- [x] Store favourites using localStorage
+- [x] Create Explore page
+- [x] Create Favourites page
+- [x] Responsive CSS design
 
-## M2: Layout and UI
-
-- [ ] Create navigation bar.
-- [ ] Design hero section with search bar.
-- [ ] Create game cards layout.
-- [ ] Add footer section.
-
-## M3: Responsive Design
-
-- [ ] Add CSS styling.
-- [ ] Make website mobile responsive.
-- [ ] Test desktop, tablet and mobile layouts.
-
-## M4: Functionality
-
-- [ ] Connect games API using Fetch API.
-- [ ] Display game information dynamically.
-- [ ] Implement search and genre filtering.
-- [ ] Add favourites using localStorage.
-- [ ] Test and fix errors.
-
-## M5: Final Improvements
-
-- [ ] Update README with project details.
-- [ ] Add project screenshots.
-- [ ] Test all website features.
-- [ ] Deploy using GitHub Pages.
+## Pending Improvements
+- [ ] Test loading and error messages
+- [ ] Improve form validation
+- [ ] Test mobile responsiveness
+- [ ] Fix any remaining bugs
+- [ ] Complete final documentation
