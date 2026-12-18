@@ -19,8 +19,6 @@ function showGames(games) {
 
     status.textContent = `${games.length} games found`;
 
-    const favourites = getFavs().map(String);
-
     games.forEach(game => {
         const card = document.createElement("article");
         card.className = "game-card";
@@ -29,6 +27,12 @@ function showGames(games) {
         image.src = game.thumbnail;
         image.alt = game.title;
         image.loading = "lazy";
+
+        // Show a message if the game image cannot load
+        image.addEventListener("error", () => {
+            image.alt = "Game image unavailable";
+            image.src = "";
+        });
 
         const content = document.createElement("div");
         content.className = "game-content";
@@ -61,6 +65,7 @@ function showGames(games) {
 
         const playButton = document.createElement("button");
         playButton.textContent = "View Game";
+
         playButton.addEventListener("click", () => {
             window.open(game.game_url, "_blank", "noopener");
         });
@@ -94,6 +99,8 @@ function filterGames() {
 }
 
 function loadGenres() {
+    genreFilter.innerHTML = '<option value="">All Genres</option>';
+
     const genres = [...new Set(allGames.map(game => game.genre))]
         .filter(Boolean)
         .sort();
@@ -107,18 +114,25 @@ function loadGenres() {
 }
 
 async function init() {
-    try {
-        status.textContent = "Loading games...";
+    results.innerHTML = "";
+    status.textContent = "Loading games...";
 
+    try {
         allGames = await getGames();
 
+        if (!Array.isArray(allGames)) {
+            throw new Error("Invalid game data");
+        }
+
         loadGenres();
-        showGames(allGames);
+        filterGames();
 
     } catch (error) {
-        console.error(error);
+        console.error("Game loading error:", error);
+
+        results.innerHTML = "";
         status.textContent =
-            "Unable to load games. Please check your internet connection.";
+            "Unable to load games. Please check your internet connection and try again.";
     }
 }
 
