@@ -21,6 +21,24 @@ Gamers often find it difficult to discover games based on their interests. Game 
 - Fetch API
 - localStorage
 - Git and GitHub
+## Project Development
+
+Game Explorer is developed using:
+
+- HTML5 for website structure
+- CSS3 for styling and responsive design
+- JavaScript for interactive features
+- Fetch API to retrieve game information
+- Local Storage to save favourite games
+
+## Main Features
+
+- Browse available games
+- Search games by title
+- Filter games by genre
+- Add and remove favourite games
+- View game details through the official game website
+- Responsive design for different screen sizes
 
 ## Project Structure
 - index.html – Main page
