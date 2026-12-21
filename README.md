@@ -1,57 +1,137 @@
-# Game Explorer 🎮
+# 🎮 Game Explorer
 
-## About the Project
-Game Explorer is a gaming discovery website that helps users explore video games, search games by name, filter games by genre and save favourite games.
+A web-based gaming platform that allows users to explore free-to-play games, search for games, filter them by genre and save their favourite games.
 
-## Problem Statement
-Gamers often find it difficult to discover games based on their interests. Game Explorer provides an organised platform to discover and manage video games.
+## 🌐 Project Overview
 
-## Features
-- Explore video games.
-- Search games by name.
+Game Explorer uses the FreeToGame API to retrieve and display game information dynamically. Users can browse available games, search for specific titles, filter games by genre and manage their favourite games using browser LocalStorage.
+
+## ✨ Features
+
+- Browse free-to-play games.
+- Fetch game information using the FreeToGame API.
+- Search games by title.
 - Filter games by genre.
-- View game details.
-- Save favourite games.
-- Responsive website design.
+- Add and remove favourite games.
+- Save favourites using LocalStorage.
+- Responsive gaming-themed user interface.
+- Loading, empty and error messages.
+- Separate Explore and Favourites pages.
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (ES6+)
 - Fetch API
-- localStorage
+- LocalStorage
 - Git and GitHub
-## Project Development
+- Visual Studio Code
+- Live Server
 
-Game Explorer is developed using:
+## 📸 Screenshots
 
-- HTML5 for website structure
-- CSS3 for styling and responsive design
-- JavaScript for interactive features
-- Fetch API to retrieve game information
-- Local Storage to save favourite games
+### Homepage
+![Homepage](screenshots/homepage.png)
 
-## Main Features
+### Game Collection
+![Game Collection](screenshots/api-games.png)
 
-- Browse available games
-- Search games by title
-- Filter games by genre
-- Add and remove favourite games
-- View game details through the official game website
-- Responsive design for different screen sizes
+### Search and Filter
+![Search and Filter](screenshots/search-filter.png)
 
-## Project Structure
-- index.html – Main page
-- pages/ – Other website pages
-- css/ – Stylesheets
-- js/ – JavaScript files
-- images/ – Images
-- docs/ – Project documentation
+### Favourites
+![Favourites](screenshots/favourites.png)
 
-## How to Run
-1. Clone or download the repository.
-2. Open the project in VS Code.
-3. Open index.html using Live Server.
+> Make sure these image filenames match the actual files in your screenshots folder.
 
-## Author
-EEmana Yoeswar
+## 📁 Project Structure
+
+```text
+Game-explorer/
+│
+├── css/
+│   ├── style.css
+│   └── responsive.css
+│
+├── docs/
+│   └── MENTOR-CHECKIN.md
+│
+├── pages/
+│   ├── explore.html
+│   ├── favourites.html
+│   └── about.html
+│
+├── scripts/
+│   ├── api.js
+│   ├── app.js
+│   ├── storage.js
+│   └── validation.js
+│
+├── screenshots/
+│
+├── index.html
+├── README.md
+├── TESTING.md
+├── BUG-LOG.md
+├── TODO.md
+└── .gitignore
+```
+
+## 🚀 How to Run the Project
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/stellar-2025/Game-explorer.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Install the Live Server extension if it is not already installed.
+
+4. Right-click `index.html`.
+
+5. Select **Open with Live Server**.
+
+6. Open the website in your browser.
+
+## 🧪 Testing
+
+The project was tested for:
+
+- Homepage loading.
+- API integration.
+- Game search.
+- Genre filtering.
+- Adding and removing favourites.
+- LocalStorage functionality.
+- Loading and error messages.
+- Empty search results.
+- Navigation between pages.
+- Mobile responsiveness.
+
+See [TESTING.md](TESTING.md) for the test cases and actual results.
+
+## 🔮 Future Improvements
+
+- User registration and login.
+- Advanced game sorting.
+- Game ratings and reviews.
+- Detailed game information pages.
+- More gaming categories and recommendations.
+
+## 🔗 Project Links
+
+- **GitHub Repository:** https://github.com/stellar-2025/Game-explorer
+- **Live Demo:** Add your GitHub Pages URL after deployment.
+
+## 👨‍💻 Author
+
+**Game Explorer – HackGeniX Final Project**
+
+Developed as part of the HackGeniX Web Development Training Program.
+
+## 📄 API Attribution
+
+Game data is provided by [FreeToGame](https://www.freetogame.com/).
